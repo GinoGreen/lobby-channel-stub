@@ -1,0 +1,13 @@
+{
+  "itemGroup.lobbychannelstub": "Example Mod Tab",
+  "block.lobbychannelstub.example_block": "Example Block",
+  "item.lobbychannelstub.example_item": "Example Item",
+
+  "lobbychannelstub.configuration.title": "LobbyChannelStub Configs",
+  "lobbychannelstub.configuration.section.lobbychannelstub.common.toml": "LobbyChannelStub Configs",
+  "lobbychannelstub.configuration.section.lobbychannelstub.common.toml.title": "LobbyChannelStub Configs",
+  "lobbychannelstub.configuration.items": "Item List",
+  "lobbychannelstub.configuration.logDirtBlock": "Log Dirt Block",
+  "lobbychannelstub.configuration.magicNumberIntroduction": "Magic Number Text",
+  "lobbychannelstub.configuration.magicNumber": "Magic Number"
+}

@@ -1,0 +1,37 @@
+# LobbyChannelStub Configuration Example
+# Place this file in: config/lobbychannelstub-common.toml
+
+# Enable or disable the channel stubbing feature
+# When enabled, clients with different mods can connect to the server
+enableChannelStub = true
+
+# Blacklist of client-side mod IDs to bypass compatibility checks for
+# Only these mods will have their checks bypassed
+# Example: ["diagonalblocks", "watervision", "clienttweaks"]
+clientModBlacklist = [
+    # Visual/cosmetic client mods
+    "betterthirdperson",
+    "wavycapes",
+    "entityculling",
+    "dynamiclights",
+    
+    # Client-side gameplay mods that cause issues
+    "musketmod",
+    "craftedcore",
+    "spell_engine",
+    "fallingtrees",
+    
+    # Other problematic mods
+    "diagonalblocks",
+    "watervision"
+]
+
+# Enable detailed logging of channel verification attempts
+# Useful for debugging connection issues
+logChannelVerification = true
+
+# Block mixins from blacklisted client-side mods
+# This prevents client-side mods from interfering with the game logic
+# Note: Changes require a restart to take effect
+# You can also use system property: -Dlobbychannelstub.mixin.blacklist=mod1,mod2
+blockBlacklistedMixins = true
